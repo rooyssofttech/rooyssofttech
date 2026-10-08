@@ -1,39 +1,216 @@
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
+/**
+ * Rooys Soft Tech - Interactive Script
+ * Handles animations, form submissions, smooth scroll, stats counter, and interactive modals.
+ */
+
+document.addEventListener('DOMContentLoaded', function () {
+    // 1. Initialize AOS if available
+    if (typeof AOS !== 'undefined') {
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 80
         });
-    });
-});
+    }
 
-// Form submission handling
-const contactForm = document.getElementById('contactForm');
-contactForm.addEventListener('submit', function(e) {
-    e.preventDefault();
-    const formData = new FormData(this);
-    
-    // Here you would typically send the form data to a server
-    // For now, we'll just show an alert
-    alert('Thank you for your message! We will get back to you soon.');
-    this.reset();
-});
+    // 2. Navbar shrink & background change on scroll
+    const navbar = document.querySelector('.navbar-custom');
+    const backToTopBtn = document.getElementById('backToTopBtn');
 
-// Add animation on scroll
-const observerOptions = {
-    threshold: 0.1
-};
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('animate');
+    window.addEventListener('scroll', function () {
+        if (window.scrollY > 50) {
+            if (navbar) navbar.classList.add('scrolled');
+            if (backToTopBtn) backToTopBtn.classList.add('show');
+        } else {
+            if (navbar) navbar.classList.remove('scrolled');
+            if (backToTopBtn) backToTopBtn.classList.remove('show');
         }
     });
-}, observerOptions);
 
-// Observe elements that should be animated
-document.querySelectorAll('.service-card, .about-content, .contact-form').forEach((el) => {
-    observer.observe(el);
+    if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    }
+
+    // 3. Smooth scrolling for hash links with navbar offset
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#' || targetId === '#!') return;
+
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                e.preventDefault();
+                const navHeight = navbar ? navbar.offsetHeight : 70;
+                const elementPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+                const offsetPosition = elementPosition - navHeight - 10;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+
+                // Close mobile navbar if open
+                const navToggler = document.querySelector('.navbar-toggler');
+                const navCollapse = document.querySelector('.navbar-collapse');
+                if (navCollapse && navCollapse.classList.contains('show')) {
+                    if (navToggler) navToggler.click();
+                }
+            }
+        });
+    });
+
+    // 4. Live Counter Animation
+    const counters = document.querySelectorAll('.stat-count');
+    let countersStarted = false;
+
+    function runCounters() {
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const duration = 2000;
+            const stepTime = 25;
+            const steps = duration / stepTime;
+            const increment = target / steps;
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    counter.innerText = target;
+                    clearInterval(timer);
+                } else {
+                    counter.innerText = Math.floor(current);
+                }
+            }, stepTime);
+        });
+    }
+
+    const statsSection = document.querySelector('.stats-section');
+    if (statsSection && counters.length > 0) {
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && !countersStarted) {
+                countersStarted = true;
+                runCounters();
+            }
+        }, { threshold: 0.3 });
+        observer.observe(statsSection);
+    }
+
+    // 5. Portfolio Filtering
+    const filterButtons = document.querySelectorAll('.portfolio-filter-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+    if (filterButtons.length > 0) {
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', function () {
+                filterButtons.forEach(b => b.classList.remove('active', 'btn-primary'));
+                filterButtons.forEach(b => b.classList.add('btn-outline-secondary'));
+                this.classList.add('active', 'btn-primary');
+                this.classList.remove('btn-outline-secondary');
+
+                const filterValue = this.getAttribute('data-filter');
+                portfolioItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 50);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.95)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 250);
+                    }
+                });
+            });
+        });
+    }
+
+    // 6. Interactive Contact Form Submission
+    const contactForm = document.getElementById('contactForm');
+    const formResponseModal = document.getElementById('formSuccessModal');
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.innerHTML;
+
+            // Loading state
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span> Sending Message...';
+
+            const name = document.getElementById('contactName')?.value || '';
+            const email = document.getElementById('contactEmail')?.value || '';
+            const service = document.getElementById('contactService')?.value || 'General Inquiry';
+            const message = document.getElementById('contactMessage')?.value || '';
+
+            // Simulate realistic submission
+            setTimeout(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+
+                // Show Bootstrap Modal or Fallback Toast
+                if (typeof bootstrap !== 'undefined' && formResponseModal) {
+                    const modal = new bootstrap.Modal(formResponseModal);
+                    modal.show();
+                } else {
+                    alert(`Thank you, ${name}! Your inquiry for ${service} has been received. Our team will contact you at ${email} shortly.`);
+                }
+
+                contactForm.reset();
+            }, 1000);
+        });
+    }
+
+    // 7. Interactive Quote Request Form (Modal)
+    const quoteForm = document.getElementById('quoteModalForm');
+    if (quoteForm) {
+        quoteForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const submitBtn = quoteForm.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.innerHTML;
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status"></span> Submitting...';
+
+            setTimeout(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+
+                // Close quote modal
+                const quoteModalElement = document.getElementById('quoteModal');
+                if (quoteModalElement && typeof bootstrap !== 'undefined') {
+                    const quoteModalInstance = bootstrap.Modal.getInstance(quoteModalElement);
+                    if (quoteModalInstance) quoteModalInstance.hide();
+                }
+
+                // Show success modal
+                if (formResponseModal && typeof bootstrap !== 'undefined') {
+                    const modal = new bootstrap.Modal(formResponseModal);
+                    modal.show();
+                } else {
+                    alert('Your quote request has been received. We will get back to you with custom estimates within 24 hours!');
+                }
+
+                quoteForm.reset();
+            }, 900);
+        });
+    }
+
+    // 8. Auto set current year in footer
+    const currentYearElem = document.getElementById('currentYear');
+    if (currentYearElem) {
+        currentYearElem.textContent = new Date().getFullYear();
+    }
 });

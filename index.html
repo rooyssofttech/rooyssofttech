@@ -3,162 +3,1236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rooys Soft Tech</title>
+    <title>Rooys Soft Tech | Leading Software Development, Web & CRM Solutions</title>
+    <meta name="description" content="Rooys Soft Tech delivers modern website development, custom CRM solutions, media archival storage, and digital transformation for businesses worldwide.">
+    <meta name="keywords" content="Rooys Soft Tech, web development, custom CRM, media archival, software solutions, IT company, digital transformation">
+    <meta name="author" content="Rooys Soft Tech">
+
+    <!-- Open Graph / Social Meta Tags -->
+    <meta property="og:title" content="Rooys Soft Tech | Leading Software Development">
+    <meta property="og:description" content="Your partner in digital transformation. Web apps, enterprise CRM, and media archival systems.">
+    <meta property="og:image" content="./logo.png">
+    <meta property="og:url" content="https://rooyssofttech.github.io/rooyssofttech/">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6.5.2 & Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-     <link rel="icon" type="image/png" href="./logo.png">
 </head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="./logo.png" alt="Rooy's Soft Tech Logo" class="logo-img">
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="100">
+
+    <!-- Top Contact & Notification Bar -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-4">
+                    <span><i class="fa-solid fa-phone me-2 text-info"></i><a href="tel:+916306333378">+91 6306333378</a></span>
+                    <span><i class="fa-solid fa-envelope me-2 text-info"></i><a href="mailto:rooyssofttech2020@gmail.com">rooyssofttech2020@gmail.com</a></span>
+                    <span><i class="fa-regular fa-clock me-2 text-info"></i>Mon - Sat: 9:00 AM - 7:00 PM</span>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="https://wa.me/916306333378" target="_blank" rel="noopener" class="text-decoration-none text-light" title="WhatsApp Support">
+                        <i class="fa-brands fa-whatsapp text-success me-1"></i> WhatsApp
+                    </a>
+                    <span class="text-secondary">|</span>
+                    <a href="https://github.com/rooyssofttech" target="_blank" rel="noopener" class="text-light" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:rooyssofttech2020@gmail.com" class="text-light" title="Email Us"><i class="fa-solid fa-paper-plane"></i></a>
+                </div>
             </div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#testimonials">Testimonials</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="./logo.png" alt="Rooys Soft Tech Logo" class="brand-logo-img">
+                <div class="brand-text">
+                    <span class="brand-title">ROOYS <span>SOFT TECH</span></span>
+                    <span class="brand-subtitle">Innovate • Automate • Scale</span>
+                </div>
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars-staggered fs-3 text-primary"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Solutions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <!-- Dedicated Subpages Dropdown -->
+                    <li class="nav-item dropdown ms-lg-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Pages
+                        </a>
+                        <ul class="dropdown-menu shadow-lg border-0 py-2">
+                            <li><a class="dropdown-item py-2" href="services.html"><i class="fa-solid fa-layer-group text-primary me-2"></i> All Services Page</a></li>
+                            <li><a class="dropdown-item py-2" href="about.html"><i class="fa-solid fa-building text-success me-2"></i> About Company Page</a></li>
+                            <li><a class="dropdown-item py-2" href="portfolio.html"><i class="fa-solid fa-briefcase text-info me-2"></i> Case Studies & Portfolio</a></li>
+                            <li><a class="dropdown-item py-2" href="contact.html"><i class="fa-solid fa-headset text-warning me-2"></i> Dedicated Contact Page</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <button class="btn btn-brand-primary" data-bs-toggle="modal" data-bs-target="#quoteModal">
+                            <i class="fa-solid fa-bolt-lightning"></i> Get a Free Quote
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner Carousel Section -->
+    <header id="home" class="hero-slider-section">
+        <div id="heroCarousel" class="carousel slide hero-carousel carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active" style="background-image: url('assets/images/banner1.jpg');">
+                    <div class="carousel-overlay">
+                        <div class="container">
+                            <div class="hero-content" data-aos="fade-up">
+                                <div class="badge-hero">
+                                    <i class="fa-solid fa-circle-check"></i> Next-Gen Enterprise Solutions
+                                </div>
+                                <h1 class="hero-title">Empowering Businesses Through <span class="text-gradient">Intelligent Software</span></h1>
+                                <p class="hero-desc">We build mission-critical web applications, automated CRM ecosystems, and secure high-capacity media archival storage solutions engineered for scale.</p>
+                                <div class="d-flex flex-wrap gap-3">
+                                    <a href="#services" class="btn btn-brand-primary btn-lg">
+                                        <i class="fa-solid fa-rocket"></i> Explore Services
+                                    </a>
+                                    <button class="btn btn-brand-outline btn-lg" data-bs-toggle="modal" data-bs-target="#quoteModal">
+                                        <i class="fa-solid fa-comments"></i> Get Free Consultation
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item" style="background-image: url('assets/images/banner2.jpg');">
+                    <div class="carousel-overlay">
+                        <div class="container">
+                            <div class="hero-content">
+                                <div class="badge-hero">
+                                    <i class="fa-solid fa-code"></i> Modern Full-Stack Engineering
+                                </div>
+                                <h2 class="hero-title">Architecting Fast, <span class="text-gradient">Scalable & Responsive</span> Web Apps</h2>
+                                <p class="hero-desc">From responsive corporate web portals to complex cloud platforms, our software combines stunning UI/UX design with reliable backend performance.</p>
+                                <div class="d-flex flex-wrap gap-3">
+                                    <a href="services.html" class="btn btn-brand-secondary btn-lg">
+                                        <i class="fa-solid fa-laptop-code"></i> Web Development
+                                    </a>
+                                    <a href="#contact" class="btn btn-brand-outline btn-lg">
+                                        <i class="fa-solid fa-phone"></i> Talk to Us
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item" style="background-image: url('assets/images/banner3.jpg');">
+                    <div class="carousel-overlay">
+                        <div class="container">
+                            <div class="hero-content">
+                                <div class="badge-hero">
+                                    <i class="fa-solid fa-database"></i> CRM Automation & Media Archival
+                                </div>
+                                <h2 class="hero-title">Streamline Workflows With <span class="text-gradient">Custom CRM & Archival</span></h2>
+                                <p class="hero-desc">Centralize your customer interactions, automate sales pipelines, and store petabytes of media assets in highly protected, structured digital vaults.</p>
+                                <div class="d-flex flex-wrap gap-3">
+                                    <a href="#portfolio" class="btn btn-brand-primary btn-lg">
+                                        <i class="fa-solid fa-magnifying-glass-chart"></i> View Solutions
+                                    </a>
+                                    <a href="https://wa.me/916306333378" target="_blank" rel="noopener" class="btn btn-brand-secondary btn-lg">
+                                        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="control-circle" aria-hidden="true"><i class="fa-solid fa-chevron-left"></i></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="control-circle" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
     </header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Welcome to Rooy's Soft Tech</h1>
-            <p>Your Partner in Digital Transformation</p>
-            <a href="#services" class="cta-button">Explore Services</a>
-        </div>
-    </section>
-
-    <section id="services" class="services">
-        <h2>Our Services</h2>
-        <div class="services-grid">
-            <div class="service-card">
-                <i class="fas fa-laptop-code"></i>
-                <h3>Website Development</h3>
-                <p>Custom websites tailored to your business needs</p>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-database"></i>
-                <h3>CRM Solutions</h3>
-                <p>Streamline your customer management with our CRM systems</p>
-            </div>
-            <div class="service-card">
-                <i class="fas fa-film"></i>
-                <h3>Media Archival</h3>
-                <p>Secure and efficient digital media storage solutions</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="about">
-        <h2>About Us</h2>
-        <div class="about-content">
-            <div class="points-section">
-                <h3>Our Business</h3>
-                <ul>
-                    <li>Leading software development company</li>
-                    <li>Specialized in digital transformation</li>
-                    <li>Years of industry experience</li>
-                    <li>High-quality solutions</li>
-                </ul>
-            </div>
-            <div class="points-section">
-                <h3>Our Work</h3>
-                <ul>
-                    <li>Custom website development</li>
-                    <li>CRM solutions</li>
-                    <li>Media archival systems</li>
-                    <li>Digital transformation consulting</li>
-                </ul>
-            </div>
-            <div class="points-section">
-                <h3>Our Vision</h3>
-                <ul>
-                    <li>To be the most trusted software partner</li>
-                    <li>To deliver innovative solutions</li>
-                    <li>To empower businesses through technology</li>
-                    <li>To lead digital transformation</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <section id="testimonials" class="testimonials">
-        <h2>What Our Clients Say</h2>
-        <div class="testimonial-carousel">
-            <div class="testimonial-item">
-                <p>"Rooy's Soft Tech transformed our digital presence with their innovative solutions. Their team is professional and delivers results."</p>
-                <div class="testimonial-author">
-                    <!-- <img src="assets/img/testimonial1.jpg" alt="Client 1"> -->
-                    <div class="author-info">
-                        <h4>John Doe</h4>
-                        <p>CEO, Tech Corp</p>
+    <!-- Quick Highlights Strip -->
+    <section class="quick-feature-strip">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-pill">
+                        <div class="feature-pill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="feature-pill-text">
+                            <h5>Enterprise Security</h5>
+                            <p>End-to-end encrypted</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="testimonial-item">
-                <p>"Their CRM solution has revolutionized our customer management process. Highly recommended!"</p>
-                <div class="testimonial-author">
-                    <!-- <img src="assets/img/testimonial2.jpg" alt="Client 2"> -->
-                    <div class="author-info">
-                        <h4>Jane Smith</h4>
-                        <p>Marketing Director, Media Co</p>
+                <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-pill">
+                        <div class="feature-pill-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="feature-pill-text">
+                            <h5>Ultra-Fast Speed</h5>
+                            <p>Optimized architecture</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="testimonial-item">
-                <p>"The media archival system they built is exactly what we needed. Reliable and efficient!"</p>
-                <div class="testimonial-author">
-                    <!-- <img src="assets/img/testimonial3.jpg" alt="Client 3"> -->
-                    <div class="author-info">
-                        <h4>Mike Johnson</h4>
-                        <p>CTO, Entertainment Inc</p>
+                <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-pill">
+                        <div class="feature-pill-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                        <div class="feature-pill-text">
+                            <h5>Agile Delivery</h5>
+                            <p>Rapid sprints & CI/CD</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-pill">
+                        <div class="feature-pill-icon"><i class="fa-solid fa-headset"></i></div>
+                        <div class="feature-pill-text">
+                            <h5>24/7 Support</h5>
+                            <p>Dedicated tech assistance</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="contact">
-        <h2>Contact Us</h2>
-        <div class="contact-form">
-            <form id="contactForm">
-                <input type="text" placeholder="Name" required>
-                <input type="email" placeholder="Email" required>
-                <textarea placeholder="Message" required></textarea>
-                <button type="submit" class="submit-button">Send Message</button>
-            </form>
+    <!-- Stats Counter Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="stat-number"><span class="stat-count" data-target="150">0</span>+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+                        <div class="stat-number"><span class="stat-count" data-target="99">0</span>%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="stat-number"><span class="stat-count" data-target="10">0</span>+</div>
+                        <div class="stat-label">Years of Combined Expertise</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa-solid fa-server"></i></div>
+                        <div class="stat-number"><span class="stat-count" data-target="24">0</span>/7</div>
+                        <div class="stat-label">Active Monitoring & Support</div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>Rooy's Soft Tech</h3>
-                <p>Your trusted partner in software solutions</p>
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">What We Excel At</span>
+                <h2 class="section-title">Comprehensive Tech & Software Solutions</h2>
+                <p class="section-desc">Tailored digital engineering services to help startups, SMBs, and large enterprises accelerate digital transformation and gain competitive advantage.</p>
             </div>
-            <div class="footer-section">
-                <h3>Quick Links</h3>
-                <ul>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+
+            <div class="row g-4">
+                <!-- Service 1: Website Development -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-modern">
+                        <div class="service-icon-wrap">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="service-card-title">Website & Web App Development</h3>
+                        <p class="service-card-desc">Bespoke, responsive, and performance-optimized websites and web applications designed to engage visitors and turn clicks into conversions.</p>
+                        
+                        <div class="service-badge-tags">
+                            <span class="tech-tag">React / Next.js</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                            <span class="tech-tag">HTML5/CSS3</span>
+                        </div>
+
+                        <ul class="service-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Responsive across all mobile & desktop screens</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Modern UI/UX with smooth micro-interactions</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Search Engine Optimization (SEO) tuned</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Ultra-fast load times & CDN deployment</li>
+                        </ul>
+
+                        <a href="services.html#web-dev" class="service-btn">
+                            Learn More Details <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2: CRM Solutions -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-modern">
+                        <div class="service-icon-wrap">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3 class="service-card-title">Custom CRM & ERP Systems</h3>
+                        <p class="service-card-desc">Streamline and automate your entire customer journey, sales pipelines, lead management, and enterprise operations under one cohesive dashboard.</p>
+                        
+                        <div class="service-badge-tags">
+                            <span class="tech-tag">Lead Management</span>
+                            <span class="tech-tag">Sales Funnel</span>
+                            <span class="tech-tag">Role-Based Access</span>
+                            <span class="tech-tag">Analytics</span>
+                        </div>
+
+                        <ul class="service-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Automated lead capture & nurturing pipelines</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Real-time KPIs & reporting dashboards</li>
+                            <li><i class="fa-solid fa-circle-check"></i> WhatsApp & Email notification triggers</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Third-party API integrations (Payment, Telephony)</li>
+                        </ul>
+
+                        <a href="services.html#crm" class="service-btn">
+                            Learn More Details <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Media Archival -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card-modern">
+                        <div class="service-icon-wrap">
+                            <i class="fa-solid fa-film"></i>
+                        </div>
+                        <h3 class="service-card-title">Media Archival & Cloud Vaults</h3>
+                        <p class="service-card-desc">Robust digital asset storage, high-volume video/audio preservation, metadata indexing, and military-grade access control for media houses and firms.</p>
+                        
+                        <div class="service-badge-tags">
+                            <span class="tech-tag">Cloud Storage</span>
+                            <span class="tech-tag">Metadata Tagging</span>
+                            <span class="tech-tag">Encrypted Vaults</span>
+                            <span class="tech-tag">Cold Storage</span>
+                        </div>
+
+                        <ul class="service-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> High-density video, audio & document storage</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Instant fuzzy search and intelligent indexing</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Automated redundancy & backup recovery</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Granular permission control & audit logging</li>
+                        </ul>
+
+                        <a href="services.html#media-archival" class="service-btn">
+                            Learn More Details <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 4: Mobile App Development -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-modern">
+                        <div class="service-icon-wrap">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3 class="service-card-title">Mobile App Development</h3>
+                        <p class="service-card-desc">Intuitive, cross-platform iOS and Android mobile experiences engineered with smooth native performance, push notifications, and offline sync.</p>
+                        
+                        <div class="service-badge-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">iOS / Android</span>
+                            <span class="tech-tag">REST APIs</span>
+                        </div>
+
+                        <ul class="service-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Single codebase for both iOS & Android</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Real-time push alerts & geolocation</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Secure payment gateway integration</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Play Store & App Store compliance support</li>
+                        </ul>
+
+                        <a href="services.html#mobile-apps" class="service-btn">
+                            Learn More Details <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 5: UI/UX & Product Design -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card-modern">
+                        <div class="service-icon-wrap">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="service-card-title">UI/UX & Interactive Design</h3>
+                        <p class="service-card-desc">Human-centered digital product design, clickable wireframes, design systems, and engaging micro-interactions that elevate your brand.</p>
+                        
+                        <div class="service-badge-tags">
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Wireframing</span>
+                            <span class="tech-tag">Design Systems</span>
+                            <span class="tech-tag">Prototyping</span>
+                        </div>
+
+                        <ul class="service-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Deep user journey mapping & research</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Modern dark/light glassmorphic styling</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Responsive grid systems and typography</li>
+                            <li><i class="fa-solid fa-circle-check"></i> High-fidelity clickable prototypes</li>
+                        </ul>
+
+                        <a href="services.html#ui-ux" class="service-btn">
+                            Learn More Details <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 6: Cloud & DevOps -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card-modern">
+                        <div class="service-icon-wrap">
+                            <i class="fa-solid fa-cloud"></i>
+                        </div>
+                        <h3 class="service-card-title">Cloud Infrastructure & DevOps</h3>
+                        <p class="service-card-desc">Reliable cloud architecture, automated CI/CD deployment pipelines, containerization, and 99.9% uptime server management.</p>
+                        
+                        <div class="service-badge-tags">
+                            <span class="tech-tag">AWS / Azure</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">GitHub Actions</span>
+                            <span class="tech-tag">Nginx</span>
+                        </div>
+
+                        <ul class="service-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Automated build & deploy workflows</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Serverless architecture & auto-scaling</li>
+                            <li><i class="fa-solid fa-circle-check"></i> SSL certificates & DDOS protection</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Real-time uptime monitoring & alerting</li>
+                        </ul>
+
+                        <a href="services.html#cloud-devops" class="service-btn">
+                            Learn More Details <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
             </div>
-            <div class="footer-section">
-                <h3>Contact Info</h3>
-                <p>Email: rooyssofttech2020@gmail.com</p>
-                <p>Phone: +19 6306333378</p>
+
+            <!-- View All Services Banner -->
+            <div class="mt-5 p-4 rounded-4 bg-light border text-center" data-aos="fade-up">
+                <h4 class="mb-2">Need a custom software solution or tailored consultation?</h4>
+                <p class="text-muted mb-3">Our software architects are ready to review your exact business requirements.</p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <button class="btn btn-brand-primary" data-bs-toggle="modal" data-bs-target="#quoteModal">
+                        <i class="fa-solid fa-file-invoice"></i> Request Custom Quote
+                    </button>
+                    <a href="services.html" class="btn btn-outline-primary rounded-pill px-4">
+                        <i class="fa-solid fa-list-check"></i> View All Services Detailed
+                    </a>
+                </div>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Rooy's Soft Tech. All rights reserved.</p>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section-padding about-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h2 class="section-title">Architecting Digital Success For Visionary Companies</h2>
+                    <p class="lead text-primary fw-semibold">Rooys Soft Tech is a forward-thinking technology company committed to driving real digital transformation.</p>
+                    <p class="text-secondary">With a blend of seasoned engineering expertise and modern design principles, we assist businesses in modernizing their digital presence, streamlining messy operations, and unlocking measurable growth.</p>
+                    
+                    <div class="mt-4">
+                        <div class="about-feature-box">
+                            <h4><i class="fa-solid fa-bullseye"></i> Our Business</h4>
+                            <ul>
+                                <li>End-to-end full life-cycle software engineering</li>
+                                <li>Specialized in custom CRM workflows & web platforms</li>
+                                <li>Transparent agile sprints with weekly milestones</li>
+                                <li>Enterprise code quality and rigorous QA testing</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-feature-box">
+                            <h4><i class="fa-solid fa-lightbulb"></i> Our Vision</h4>
+                            <ul>
+                                <li>To be the most reliable and innovative software partner for global businesses</li>
+                                <li>To eliminate repetitive manual work through intelligent software automation</li>
+                                <li>To provide long-term technological stability and continuous post-launch support</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="about.html" class="btn btn-brand-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Read Full Company Story
+                        </a>
+                        <a href="#contact" class="btn btn-outline-secondary rounded-pill px-4">
+                            Contact Founders
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="position-relative">
+                        <div class="rounded-4 overflow-hidden shadow-lg border border-2 border-white">
+                            <img src="assets/images/banner2.jpg" alt="Rooys Soft Tech Engineering Team" class="img-fluid w-100">
+                        </div>
+                        <!-- Floating Glass Card -->
+                        <div class="position-absolute bottom-0 start-0 translate-middle-y ms-4 p-3 rounded-3 shadow-lg bg-white border d-none d-sm-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-success bg-opacity-10 text-success p-3 fs-3">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">100% Client Centric</h6>
+                                <small class="text-muted">Dedicated Project Managers</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Dark Banner Section -->
+    <section class="section-padding why-choose-us">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="badge-hero"><i class="fa-solid fa-star"></i> Our Competitive Edge</span>
+                <h2 class="text-white section-title">Why Companies Choose Rooys Soft Tech</h2>
+                <p class="text-light opacity-75 section-desc">We do not just write code; we solve real business friction with scalable architecture and dependable engineering.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="why-card">
+                        <div class="why-card-icon"><i class="fa-solid fa-gears"></i></div>
+                        <h4>Tailored Engineering</h4>
+                        <p>No cookie-cutter templates. Every architecture is molded to your unique business workflows and compliance needs.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="why-card">
+                        <div class="why-card-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                        <h4>On-Time Delivery</h4>
+                        <p>We respect deadlines. Transparent roadmaps and continuous sprint reviews ensure timely and predictable product launches.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="why-card">
+                        <div class="why-card-icon"><i class="fa-solid fa-lock"></i></div>
+                        <h4>Security & Privacy First</h4>
+                        <p>Encrypted data channels, OWASP-compliant standards, role access tiers, and rigorous backup automation for peace of mind.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="why-card">
+                        <div class="why-card-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <h4>Long-Term Partnership</h4>
+                        <p>From initial design to post-launch scaling and server management, we remain your reliable technology ally throughout.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Solutions / Portfolio Section -->
+    <section id="portfolio" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Our Proven Work</span>
+                <h2 class="section-title">Featured Solutions & Case Studies</h2>
+                <p class="section-desc">Explore how our customized digital solutions create impact, improve operational efficiency, and deliver tangible results for clients.</p>
+                
+                <!-- Filter Buttons -->
+                <div class="d-flex justify-content-center flex-wrap gap-2 mt-4">
+                    <button class="btn btn-primary portfolio-filter-btn active" data-filter="all">All Projects</button>
+                    <button class="btn btn-outline-secondary portfolio-filter-btn" data-filter="web">Web Platforms</button>
+                    <button class="btn btn-outline-secondary portfolio-filter-btn" data-filter="crm">CRM Solutions</button>
+                    <button class="btn btn-outline-secondary portfolio-filter-btn" data-filter="archival">Media Archival</button>
+                </div>
+            </div>
+
+            <div class="row g-4" id="portfolioGrid">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/images/banner2.jpg" alt="Enterprise Web Portal">
+                            <span class="portfolio-overlay-tag">Web Development</span>
+                        </div>
+                        <div class="portfolio-body">
+                            <h4 class="portfolio-title">OmniChannel Enterprise Portal</h4>
+                            <p class="portfolio-desc">High-performance corporate web platform engineered for real-time customer onboarding, multi-language support, and analytics.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                <span class="badge bg-primary-subtle text-primary fw-bold">Result: +65% Leads</span>
+                                <a href="portfolio.html#project-1" class="text-primary fw-semibold"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="crm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/images/banner3.jpg" alt="Cloud CRM Solution">
+                            <span class="portfolio-overlay-tag">CRM System</span>
+                        </div>
+                        <div class="portfolio-body">
+                            <h4 class="portfolio-title">Next-Gen Sales & Lead CRM</h4>
+                            <p class="portfolio-desc">Automated customer relationship platform with intelligent lead assignment, VoIP integration, and automated quotation generators.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                <span class="badge bg-success-subtle text-success fw-bold">Result: 40% Faster Pipeline</span>
+                                <a href="portfolio.html#project-2" class="text-primary fw-semibold"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4 portfolio-item" data-category="archival" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrap">
+                            <img src="assets/images/banner1.jpg" alt="Media Archival Storage">
+                            <span class="portfolio-overlay-tag">Cloud Archival</span>
+                        </div>
+                        <div class="portfolio-body">
+                            <h4 class="portfolio-title">High-Density Media Vault</h4>
+                            <p class="portfolio-desc">Enterprise media archival architecture managing 50TB+ of broadcast video, automated audio transcript indexing, and instant search.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                <span class="badge bg-info-subtle text-info fw-bold">Result: 99.99% Availability</span>
+                                <a href="portfolio.html#project-3" class="text-primary fw-semibold"><i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="portfolio.html" class="btn btn-brand-primary">
+                    <i class="fa-solid fa-folder-open"></i> Browse Complete Portfolio & Case Studies
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack Strip -->
+    <section class="section-padding bg-light border-top border-bottom">
+        <div class="container">
+            <div class="text-center mb-4">
+                <span class="section-subtitle">Our Technical Arsenal</span>
+                <h3 class="fw-bold">Modern Technologies We Master</h3>
+                <p class="text-muted">We build with industry-tested, bleeding-edge frameworks for rock-solid stability.</p>
+            </div>
+
+            <div class="row row-cols-2 row-cols-md-4 row-cols-lg-6 g-3 text-center">
+                <div class="col">
+                    <div class="p-3 bg-white rounded-3 border shadow-sm h-100 d-flex flex-column align-items-center justify-content-center">
+                        <i class="fa-brands fa-react text-info fs-1 mb-2"></i>
+                        <h6 class="mb-0 fw-bold">React.js</h6>
+                        <small class="text-muted">Frontend UI</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-white rounded-3 border shadow-sm h-100 d-flex flex-column align-items-center justify-content-center">
+                        <i class="fa-brands fa-node-js text-success fs-1 mb-2"></i>
+                        <h6 class="mb-0 fw-bold">Node.js</h6>
+                        <small class="text-muted">Backend APIs</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-white rounded-3 border shadow-sm h-100 d-flex flex-column align-items-center justify-content-center">
+                        <i class="fa-brands fa-python text-warning fs-1 mb-2"></i>
+                        <h6 class="mb-0 fw-bold">Python</h6>
+                        <small class="text-muted">Data & AI</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-white rounded-3 border shadow-sm h-100 d-flex flex-column align-items-center justify-content-center">
+                        <i class="fa-brands fa-bootstrap text-primary fs-1 mb-2"></i>
+                        <h6 class="mb-0 fw-bold">Bootstrap 5</h6>
+                        <small class="text-muted">Responsive Layout</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-white rounded-3 border shadow-sm h-100 d-flex flex-column align-items-center justify-content-center">
+                        <i class="fa-brands fa-aws text-dark fs-1 mb-2"></i>
+                        <h6 class="mb-0 fw-bold">AWS Cloud</h6>
+                        <small class="text-muted">Cloud & Storage</small>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-white rounded-3 border shadow-sm h-100 d-flex flex-column align-items-center justify-content-center">
+                        <i class="fa-brands fa-docker text-primary fs-1 mb-2"></i>
+                        <h6 class="mb-0 fw-bold">Docker</h6>
+                        <small class="text-muted">DevOps & CI/CD</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials Section -->
+    <section id="testimonials" class="section-padding testimonials-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Real Client Feedback</span>
+                <h2 class="section-title">What Our Industry Partners Say</h2>
+                <p class="section-desc">Hear how businesses have achieved measurable digital growth partnering with Rooys Soft Tech.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Testimonial 1 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card-modern">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Rooy's Soft Tech completely transformed our digital presence with their innovative solutions. Their engineering team is extremely professional, attentive to detail, and delivers high-impact results ahead of deadlines."</p>
+                        <div class="testimonial-client">
+                            <img src="assets/images/testimonial1.jpg" alt="John Doe" class="client-avatar">
+                            <div class="client-info">
+                                <h5>John Doe</h5>
+                                <p>CEO, Tech Corp Global</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card-modern">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Their CRM solution has revolutionized our customer management and follow-up process. We experienced an immediate 40% uptick in sales team responsiveness. Highly recommended to any fast-growing team!"</p>
+                        <div class="testimonial-client">
+                            <img src="assets/images/testimonial2.jpg" alt="Jane Smith" class="client-avatar">
+                            <div class="client-info">
+                                <h5>Jane Smith</h5>
+                                <p>Marketing Director, Media Co</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card-modern">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <div class="testimonial-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"The media archival and cloud retrieval system Rooys Soft Tech built is exactly what our broadcast studio needed. Fast indexing, high redundancy, and zero downtime. Reliable, efficient, and top-tier support!"</p>
+                        <div class="testimonial-client">
+                            <img src="assets/images/testimonial3.jpg" alt="Mike Johnson" class="client-avatar">
+                            <div class="client-info">
+                                <h5>Mike Johnson</h5>
+                                <p>CTO, Entertainment Inc</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Engagement Models Section -->
+    <section id="pricing" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Flexible Collaboration</span>
+                <h2 class="section-title">Transparent Engagement Packages</h2>
+                <p class="section-desc">Choose a plan that fits your growth stage. We provide predictable pricing and comprehensive support.</p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+                <!-- Startup Plan -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-card">
+                        <h4 class="pricing-title">Startup Launch</h4>
+                        <p class="pricing-desc">Perfect for small businesses & startups building their first digital footprint.</p>
+                        <div class="mb-4">
+                            <span class="h2 fw-bold text-dark">Flexible</span>
+                            <span class="text-muted">/ Milestone Based</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> Custom Responsive Website</li>
+                            <li><i class="fa-solid fa-check"></i> Up to 5 Core Pages</li>
+                            <li><i class="fa-solid fa-check"></i> Basic SEO Optimization</li>
+                            <li><i class="fa-solid fa-check"></i> Contact Form & WhatsApp Integration</li>
+                            <li><i class="fa-solid fa-check"></i> 1 Month Post-Launch Support</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100 rounded-pill py-2" data-bs-toggle="modal" data-bs-target="#quoteModal">Choose Startup</button>
+                    </div>
+                </div>
+
+                <!-- Growth / Pro Plan -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-card popular">
+                        <span class="popular-badge">Most Popular</span>
+                        <h4 class="pricing-title">Business Growth</h4>
+                        <p class="pricing-desc">Designed for scaling companies requiring dynamic web platforms & CRM systems.</p>
+                        <div class="mb-4">
+                            <span class="h2 fw-bold text-primary">Custom Value</span>
+                            <span class="text-muted">/ Dedicated Sprint</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> Complete Web App or Custom CRM</li>
+                            <li><i class="fa-solid fa-check"></i> Role-Based Permissions & Auth</li>
+                            <li><i class="fa-solid fa-check"></i> Database Architecture & APIs</li>
+                            <li><i class="fa-solid fa-check"></i> Automated Email & WhatsApp Alerts</li>
+                            <li><i class="fa-solid fa-check"></i> 3 Months Comprehensive Support</li>
+                        </ul>
+                        <button class="btn btn-brand-primary w-100 rounded-pill py-2" data-bs-toggle="modal" data-bs-target="#quoteModal">Get Started Now</button>
+                    </div>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-card">
+                        <h4 class="pricing-title">Enterprise Custom</h4>
+                        <p class="pricing-desc">Full-scale digital architecture, cloud media archival vaults, and 24/7 dedicated engineers.</p>
+                        <div class="mb-4">
+                            <span class="h2 fw-bold text-dark">Enterprise</span>
+                            <span class="text-muted">/ Retainer or SOW</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> Full Architecture & Cloud Infrastructure</li>
+                            <li><i class="fa-solid fa-check"></i> Media Archival Vaults with TB Storage</li>
+                            <li><i class="fa-solid fa-check"></i> Microservices & DevOps Pipelines</li>
+                            <li><i class="fa-solid fa-check"></i> SLA-backed 24/7 Technical Support</li>
+                            <li><i class="fa-solid fa-check"></i> Dedicated Tech Lead & Code Reviews</li>
+                        </ul>
+                        <button class="btn btn-outline-primary w-100 rounded-pill py-2" data-bs-toggle="modal" data-bs-target="#quoteModal">Contact Enterprise</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-desc">Everything you need to know about our development lifecycle, technologies, and pricing.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="accordion accordion-custom" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="true" aria-controls="faqCollapse1">
+                                    What services does Rooys Soft Tech specialize in?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse1" class="accordion-collapse collapse show" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We specialize in custom web application development, tailor-made CRM and ERP systems, secure high-volume media archival and cloud storage, mobile app engineering (iOS/Android), and UI/UX design.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                    How long does an average web or CRM project take?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    A standard responsive website or MVP portal is typically delivered in 2 to 4 weeks. Complex enterprise CRM workflows or media archival systems typically take 6 to 12 weeks depending on custom integrations and data migration needs.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                    Do you provide post-launch maintenance and technical support?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! Every project includes a complimentary warranty and support period. In addition, we provide flexible annual maintenance contracts (AMC), server monitoring, and feature iteration packages.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                    How is data protected in your CRM and media archival solutions?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Security is fundamental to our architecture. We implement SSL/TLS encryption for all data in transit, AES-256 encryption at rest, automated offsite daily backups, and strict role-based access control (RBAC).
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faqHeading5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                    How can we get started with Rooys Soft Tech?
+                                </button>
+                            </h2>
+                            <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Simply fill out the contact form below, email us at <a href="mailto:rooyssofttech2020@gmail.com">rooyssofttech2020@gmail.com</a>, or message us on WhatsApp at <a href="https://wa.me/916306333378" target="_blank" rel="noopener">+91 6306333378</a>. We will schedule a free discovery call within 24 hours.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="section-padding contact-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Let's Build Something Exceptional Together</h2>
+                <p class="section-desc">Ready to turn your vision into a scalable, high-performance software reality? Reach out for a complimentary consultation.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Contact Info Card -->
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="contact-card-info">
+                        <h3>Connect With Us</h3>
+                        <p>Have an upcoming project or need advice on upgrading your existing tech stack? Our engineering team is here to assist.</p>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h6>Direct Email</h6>
+                                <a href="mailto:rooyssofttech2020@gmail.com">rooyssofttech2020@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h6>Phone Call</h6>
+                                <a href="tel:+916306333378">+91 6306333378</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon-box"><i class="fa-brands fa-whatsapp text-success"></i></div>
+                            <div>
+                                <h6>Instant WhatsApp</h6>
+                                <a href="https://wa.me/916306333378" target="_blank" rel="noopener">+91 6306333378 (Available 24/7)</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-icon-box"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h6>Working Hours</h6>
+                                <span>Monday – Saturday: 9:00 AM – 7:00 PM</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 pt-3 border-top border-secondary">
+                            <h6 class="text-white mb-3">Instant Action:</h6>
+                            <a href="https://wa.me/916306333378?text=Hello%20Rooys%20Soft%20Tech,%20I%20would%20like%20to%20discuss%20a%20software%20project" target="_blank" rel="noopener" class="btn btn-success w-100 rounded-pill py-2 fw-semibold">
+                                <i class="fa-brands fa-whatsapp me-2 fs-5"></i> Chat Directly on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Card -->
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="contact-form-card">
+                        <h4 class="mb-3 text-dark fw-bold">Send Us a Direct Message</h4>
+                        <p class="text-muted mb-4">Fill out the quick form below and our lead technical consultant will respond within 24 hours.</p>
+
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contactName" class="form-label fw-semibold">Your Full Name <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="contactName" placeholder="e.g. Rahul Sharma / John Doe" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactEmail" class="form-label fw-semibold">Email Address <span class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="contactEmail" placeholder="e.g. name@company.com" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactPhone" class="form-label fw-semibold">Phone Number</label>
+                                    <input type="tel" class="form-control" id="contactPhone" placeholder="e.g. +91 98765 43210">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactService" class="form-label fw-semibold">Service Needed <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="contactService" required>
+                                        <option value="" disabled selected>Select a Service</option>
+                                        <option value="Website Development">Custom Website & Web Application</option>
+                                        <option value="CRM Solutions">Enterprise CRM / ERP System</option>
+                                        <option value="Media Archival">Media Archival & Cloud Storage</option>
+                                        <option value="Mobile App Development">Mobile App (iOS/Android)</option>
+                                        <option value="UI/UX Design">UI/UX & Product Design</option>
+                                        <option value="Cloud & DevOps">Cloud Infrastructure & DevOps</option>
+                                        <option value="Other / Consulting">Other Digital Transformation</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactMessage" class="form-label fw-semibold">Project Details / Message <span class="text-danger">*</span></label>
+                                    <textarea class="form-control" id="contactMessage" rows="4" placeholder="Briefly describe your requirements, timeline, or objectives..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-brand-primary w-100 py-3 fs-6">
+                                        <i class="fa-solid fa-paper-plane me-2"></i> Send Project Inquiry
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Col 1: About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <img src="./logo.png" alt="Rooys Soft Tech Logo" class="brand-logo-img bg-white p-1 rounded-2" style="height: 44px;">
+                            <span class="fs-4 fw-bold text-white font-monospace">ROOYS SOFT TECH</span>
+                        </div>
+                        <p class="text-light opacity-75 small">Empowering businesses through cutting-edge web applications, automated CRM ecosystems, and enterprise media archival storage solutions engineered for growth and reliability.</p>
+                        <div class="footer-social-links">
+                            <a href="https://wa.me/916306333378" target="_blank" rel="noopener" class="social-circle text-success" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="mailto:rooyssofttech2020@gmail.com" class="social-circle text-info" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                            <a href="https://github.com/rooyssofttech" target="_blank" rel="noopener" class="social-circle text-light" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="tel:+916306333378" class="social-circle text-warning" title="Call Us"><i class="fa-solid fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="#home"><i class="fa-solid fa-chevron-right fs-6"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fa-solid fa-chevron-right fs-6"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fa-solid fa-chevron-right fs-6"></i> All Services</a></li>
+                            <li><a href="portfolio.html"><i class="fa-solid fa-chevron-right fs-6"></i> Portfolio</a></li>
+                            <li><a href="#pricing"><i class="fa-solid fa-chevron-right fs-6"></i> Pricing</a></li>
+                            <li><a href="contact.html"><i class="fa-solid fa-chevron-right fs-6"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Col 3: Services -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Core Solutions</h5>
+                        <ul class="footer-links">
+                            <li><a href="services.html#web-dev"><i class="fa-solid fa-chevron-right fs-6"></i> Web Development</a></li>
+                            <li><a href="services.html#crm"><i class="fa-solid fa-chevron-right fs-6"></i> CRM Solutions</a></li>
+                            <li><a href="services.html#media-archival"><i class="fa-solid fa-chevron-right fs-6"></i> Media Archival</a></li>
+                            <li><a href="services.html#mobile-apps"><i class="fa-solid fa-chevron-right fs-6"></i> Mobile Apps</a></li>
+                            <li><a href="services.html#cloud-devops"><i class="fa-solid fa-chevron-right fs-6"></i> Cloud & DevOps</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Col 4: Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h5>Contact Us</h5>
+                        <p class="small text-light opacity-75 mb-2"><i class="fa-solid fa-envelope text-info me-2"></i> rooyssofttech2020@gmail.com</p>
+                        <p class="small text-light opacity-75 mb-2"><i class="fa-solid fa-phone text-info me-2"></i> +91 6306333378</p>
+                        <p class="small text-light opacity-75 mb-3"><i class="fa-brands fa-whatsapp text-success me-2"></i> WhatsApp: +91 6306333378</p>
+                        <p class="small text-light opacity-75"><i class="fa-solid fa-location-dot text-danger me-2"></i> India (Global Delivery)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="footer-bottom-bar text-center">
+                <p class="mb-0">&copy; <span id="currentYear">2026</span> Rooys Soft Tech. All Rights Reserved. Designed with modern responsive architecture.</p>
+            </div>
         </div>
     </footer>
 
+    <!-- Floating Action Buttons -->
+    <a href="https://wa.me/916306333378?text=Hello%20Rooys%20Soft%20Tech,%20I%20am%20interested%20in%20your%20services" target="_blank" rel="noopener" class="floating-whatsapp" title="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="#" class="back-to-top" id="backToTopBtn" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Modal: Request a Quote -->
+    <div class="modal fade" id="quoteModal" tabindex="-1" aria-labelledby="quoteModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-dark text-white p-4">
+                    <h5 class="modal-title fw-bold" id="quoteModalLabel"><i class="fa-solid fa-bolt-lightning text-warning me-2"></i> Request a Free Custom Quote</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="quoteModalForm">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Your Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" required placeholder="Enter your full name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email Address <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" required placeholder="name@company.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Phone / WhatsApp Number</label>
+                            <input type="tel" class="form-control" placeholder="+91 ...">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Select Target Service</label>
+                            <select class="form-select" required>
+                                <option value="Website Development">Custom Web Application Development</option>
+                                <option value="CRM Solutions">CRM & Sales Automation</option>
+                                <option value="Media Archival">Media Archival Cloud System</option>
+                                <option value="Mobile App">Mobile App Development</option>
+                                <option value="Other">Consulting & Full Modernization</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Project Scope & Estimated Timeline</label>
+                            <textarea class="form-control" rows="3" placeholder="Briefly describe what you want to build..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-brand-primary w-100 py-2 fs-6">Submit Free Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Form Submission Success -->
+    <div class="modal fade" id="formSuccessModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-4 border-0 shadow-lg">
+                <div class="modal-body">
+                    <div class="rounded-circle bg-success bg-opacity-10 text-success d-inline-flex p-3 fs-1 mb-3">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <h3 class="fw-bold mb-2">Inquiry Received!</h3>
+                    <p class="text-muted mb-4">Thank you for reaching out to Rooys Soft Tech. Our technical team has received your message and will contact you within 24 hours.</p>
+                    <div class="d-flex justify-content-center gap-2">
+                        <button type="button" class="btn btn-brand-primary px-4" data-bs-dismiss="modal">Got it, thank you!</button>
+                        <a href="https://wa.me/916306333378" target="_blank" rel="noopener" class="btn btn-success px-4">
+                            <i class="fa-brands fa-whatsapp me-1"></i> WhatsApp Us Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Custom Script -->
     <script src="script.js"></script>
 </body>
 </html>

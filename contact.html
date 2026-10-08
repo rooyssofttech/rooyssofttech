@@ -54,11 +54,25 @@
                     <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="portfolio.html">Solutions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQ</a></li>
                     <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
-                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <a href="#contactFormSection" class="btn btn-brand-primary">
-                            <i class="fa-solid fa-bolt-lightning"></i> Get a Free Quote
+                    <li class="nav-item dropdown ms-lg-2">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Pages
                         </a>
+                        <ul class="dropdown-menu shadow-lg border-0 py-2">
+                            <li><a class="dropdown-item py-2" href="services.html"><i class="fa-solid fa-layer-group text-primary me-2"></i> All Services Page</a></li>
+                            <li><a class="dropdown-item py-2" href="about.html"><i class="fa-solid fa-building text-success me-2"></i> About Company Page</a></li>
+                            <li><a class="dropdown-item py-2" href="portfolio.html"><i class="fa-solid fa-briefcase text-info me-2"></i> Case Studies & Portfolio</a></li>
+                            <li><a class="dropdown-item py-2 active" href="contact.html"><i class="fa-solid fa-headset text-warning me-2"></i> Dedicated Contact Page</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <button class="btn btn-brand-primary" data-bs-toggle="modal" data-bs-target="#quoteModal">
+                            <i class="fa-solid fa-bolt-lightning"></i> Get a Free Quote
+                        </button>
                     </li>
                 </ul>
             </div>
@@ -224,6 +238,49 @@
     <a href="https://wa.me/916306333378" target="_blank" rel="noopener" class="floating-whatsapp" title="WhatsApp Us">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
+
+    <!-- Modal: Request a Quote -->
+    <div class="modal fade" id="quoteModal" tabindex="-1" aria-labelledby="quoteModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-dark text-white p-4">
+                    <h5 class="modal-title fw-bold" id="quoteModalLabel"><i class="fa-solid fa-bolt-lightning text-warning me-2"></i> Request a Free Custom Quote</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="quoteModalForm">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Your Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" required placeholder="Enter your full name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email Address <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" required placeholder="name@company.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Phone / WhatsApp Number</label>
+                            <input type="tel" class="form-control" placeholder="+91 ...">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Select Target Service</label>
+                            <select class="form-select" required>
+                                <option value="Website Development" selected>Custom Web Application Development</option>
+                                <option value="CRM Solutions">CRM & Sales Automation</option>
+                                <option value="Media Archival">Media Archival Cloud System</option>
+                                <option value="Mobile App">Mobile App Development</option>
+                                <option value="Other">Consulting & Full Modernization</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Project Scope & Estimated Timeline</label>
+                            <textarea class="form-control" rows="3" placeholder="Briefly describe what you want to build..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-brand-primary w-100 py-2 fs-6">Submit Free Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Modal: Form Submission Success -->
     <div class="modal fade" id="formSuccessModal" tabindex="-1" aria-hidden="true">

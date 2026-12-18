@@ -154,10 +154,20 @@ document.addEventListener('DOMContentLoaded', function () {
             const service = document.getElementById('contactService')?.value || 'General Inquiry';
             const message = document.getElementById('contactMessage')?.value || '';
 
-            // Simulate realistic submission
+            // Simulate realistic submission & prefill WhatsApp action in modal
             setTimeout(() => {
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalBtnText;
+
+                if (formResponseModal) {
+                    const waBtn = formResponseModal.querySelector('a[href*="wa.me"]');
+                    if (waBtn) {
+                        const waText = encodeURIComponent(
+                            `Hello Rooys Soft Tech,\nName: ${name}\nEmail: ${email}\nService: ${service}\nDetails: ${message}`
+                        );
+                        waBtn.href = `https://wa.me/916306333378?text=${waText}`;
+                    }
+                }
 
                 // Show Bootstrap Modal or Fallback Toast
                 if (typeof bootstrap !== 'undefined' && formResponseModal) {

@@ -1186,6 +1186,11 @@ footer.main-footer {
     .hero-carousel .carousel-item {
         height: auto;
         min-height: 480px;
+    }
+
+    .hero-carousel .carousel-overlay {
+        position: relative;
+        min-height: 480px;
         padding: 60px 0;
     }
 

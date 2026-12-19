@@ -223,4 +223,80 @@ document.addEventListener('DOMContentLoaded', function () {
     if (currentYearElem) {
         currentYearElem.textContent = new Date().getFullYear();
     }
+
+    // 9. Interactive AI & Models Explorer
+    const aiTabs = document.querySelectorAll('.ai-tab-btn');
+    if (aiTabs.length > 0) {
+        const aiModelsData = {
+            llm: {
+                badge: 'LLM & RAG Enterprise Agents',
+                title: 'Custom Fine-Tuned LLMs & Retrieval Pipelines',
+                desc: 'We deploy domain-adapted language models with vector search (RAG), tool-calling workflows, and strict enterprise guardrails for CRM automation, document Q&A, and legal/technical copilots.',
+                accuracy: '97%',
+                latency: '320 ms',
+                deployment: 'Cloud / Hybrid VPC',
+                tags: ['OpenAI / Gemini APIs', 'Llama & Mistral Fine-Tuning', 'pgvector / FAISS RAG', 'Agentic Workflows']
+            },
+            vision: {
+                badge: 'Computer Vision & Document OCR',
+                title: 'High-Precision OCR, Edge Detection & Media Analysis',
+                desc: 'Powering our Smart File Scanner & Reader and media archival vaults with real-time document boundary detection, perspective correction, multi-language OCR, and automated video/image tagging.',
+                accuracy: '99.1%',
+                latency: '85 ms',
+                deployment: 'On-Device + Cloud',
+                tags: ['ML Kit & TensorFlow Lite', 'Document Edge Detection', 'Multi-Format OCR', 'Video Frame Indexing']
+            },
+            nlp: {
+                badge: 'Indic NLP & Speech Intelligence',
+                title: 'Multilingual Typing, Voice Recognition & Translation',
+                desc: 'Built into our Indic Keyboard and voice-enabled platforms—delivering fast transliteration, next-word prediction, and speech-to-text across regional Indic and global languages.',
+                accuracy: '95.8%',
+                latency: '40 ms',
+                deployment: 'On-Device Edge',
+                tags: ['Indic Transliteration', 'N-Gram & Neural Prediction', 'Speech-to-Text', 'Context Autocorrect']
+            },
+            analytics: {
+                badge: 'Predictive & Media Processing AI',
+                title: 'Smart Lead Scoring, Audio DSP & Video Synthesis',
+                desc: 'Intelligent CRM lead-conversion scoring, real-time audio pitch/tone processing, and automated image/text-to-video rendering used across our Social Media Screen Recorder and enterprise dashboards.',
+                accuracy: '94.5%',
+                latency: '110 ms',
+                deployment: 'Real-Time Pipeline',
+                tags: ['Lead Scoring Models', 'Audio DSP & TTS', 'FFmpeg / MediaCodec AI', 'Anomaly Detection']
+            }
+        };
+
+        const badgeEl = document.getElementById('aiModelBadge');
+        const titleEl = document.getElementById('aiModelTitle');
+        const descEl = document.getElementById('aiModelDesc');
+        const accEl = document.getElementById('aiMetricAccuracy');
+        const accBarEl = document.getElementById('aiMetricAccuracyBar');
+        const latEl = document.getElementById('aiMetricLatency');
+        const depEl = document.getElementById('aiMetricDeployment');
+        const tagsEl = document.getElementById('aiModelTags');
+
+        aiTabs.forEach(tab => {
+            tab.addEventListener('click', function () {
+                const key = this.getAttribute('data-ai-tab');
+                const data = aiModelsData[key];
+                if (!data) return;
+
+                aiTabs.forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+
+                if (badgeEl) badgeEl.textContent = data.badge;
+                if (titleEl) titleEl.textContent = data.title;
+                if (descEl) descEl.textContent = data.desc;
+                if (accEl) accEl.textContent = data.accuracy;
+                if (accBarEl) accBarEl.style.width = data.accuracy;
+                if (latEl) latEl.textContent = data.latency;
+                if (depEl) depEl.textContent = data.deployment;
+                if (tagsEl) {
+                    tagsEl.innerHTML = data.tags
+                        .map(tag => `<span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2">${tag}</span>`)
+                        .join('');
+                }
+            });
+        });
+    }
 });

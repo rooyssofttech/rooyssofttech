@@ -1220,3 +1220,253 @@ footer.main-footer {
         font-size: 26px;
     }
 }
+
+/* ==========================================================================
+   AI & MODELS VISUALIZATION STUDIO
+   ========================================================================== */
+.ai-studio-section {
+    position: relative;
+    background: radial-gradient(circle at 15% 20%, rgba(59, 80, 223, 0.22), transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(16, 185, 129, 0.16), transparent 45%),
+                linear-gradient(160deg, #070b14 0%, #0f172a 55%, #090e1a 100%);
+    color: #e2e8f0;
+    overflow: hidden;
+}
+
+.ai-studio-grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+    background-size: 42px 42px;
+    mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+    pointer-events: none;
+}
+
+.ai-studio-section .section-title {
+    color: #ffffff;
+}
+
+.ai-studio-section .section-desc {
+    color: #94a3b8;
+}
+
+.ai-badge-glow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(59, 80, 223, 0.2);
+    border: 1px solid rgba(140, 158, 255, 0.4);
+    color: #a5b4fc;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.ai-model-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ai-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #cbd5e1;
+    font-weight: 600;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.ai-tab-btn:hover {
+    background: rgba(59, 80, 223, 0.2);
+    border-color: rgba(140, 158, 255, 0.5);
+    color: #ffffff;
+}
+
+.ai-tab-btn.active {
+    background: linear-gradient(135deg, #3B50DF 0%, #0284c7 100%);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 8px 24px rgba(59, 80, 223, 0.4);
+}
+
+.ai-console-card {
+    background: rgba(15, 23, 42, 0.78);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+
+.ai-neural-svg {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.neural-link {
+    stroke: url(#neuralGrad);
+    stroke-width: 2;
+    stroke-dasharray: 6 6;
+    animation: neuralFlow 2.6s linear infinite;
+    opacity: 0.75;
+}
+
+.neural-node {
+    filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.6));
+    animation: neuralPulse 2.8s ease-in-out infinite;
+}
+
+.neural-node-alt {
+    filter: drop-shadow(0 0 10px rgba(140, 158, 255, 0.7));
+    animation: neuralPulse 3.4s ease-in-out infinite reverse;
+}
+
+@keyframes neuralFlow {
+    to {
+        stroke-dashoffset: -24;
+    }
+}
+
+@keyframes neuralPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.9;
+    }
+    50% {
+        transform: scale(1.12);
+        opacity: 1;
+    }
+}
+
+.ai-metric-bar-wrap {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    height: 8px;
+    overflow: hidden;
+}
+
+.ai-metric-bar {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #3B50DF, #38bdf8, #10b981);
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ai-pipeline-step {
+    position: relative;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 20px;
+    height: 100%;
+    transition: var(--transition);
+}
+
+.ai-pipeline-step:hover {
+    background: rgba(59, 80, 223, 0.14);
+    border-color: rgba(140, 158, 255, 0.45);
+    transform: translateY(-4px);
+}
+
+.ai-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #3B50DF, #0284c7);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   DEVELOPED MOBILE APPS SHOWCASE
+   ========================================================================== */
+.apps-showcase-section {
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+.app-card-modern {
+    background: #ffffff;
+    border: 1px solid rgba(59, 80, 223, 0.12);
+    border-radius: 20px;
+    padding: 26px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.app-card-modern::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #3B50DF, #8F39D6, #0284c7);
+    opacity: 0.85;
+}
+
+.app-card-modern:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(59, 80, 223, 0.14);
+    border-color: rgba(59, 80, 223, 0.35);
+}
+
+.app-icon-badge {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #3B50DF 0%, #6339D6 100%);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: 0 10px 20px rgba(59, 80, 223, 0.28);
+    flex-shrink: 0;
+}
+
+.app-compat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #DFE0FF;
+    color: #000B5C;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.app-tech-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 0.76rem;
+    font-weight: 600;
+}

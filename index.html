@@ -83,19 +83,19 @@
                         <a class="nav-link" href="#services">Services</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#ai-models">AI &amp; Models</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#our-apps">Our Apps</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#about">About Us</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#portfolio">Solutions</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#testimonials">Testimonials</a>
-                    </li>
-                    <li class="nav-item">
                         <a class="nav-link" href="#pricing">Pricing</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#faq">FAQ</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#contact">Contact</a>
@@ -139,10 +139,10 @@
                         <div class="container">
                             <div class="hero-content" data-aos="fade-up">
                                 <div class="badge-hero">
-                                    <i class="fa-solid fa-circle-check"></i> Next-Gen Enterprise Solutions
+                                    <i class="fa-solid fa-brain"></i> AI Models, Mobile Apps &amp; Enterprise Software
                                 </div>
-                                <h1 class="hero-title">Empowering Businesses Through <span class="text-gradient">Intelligent Software</span></h1>
-                                <p class="hero-desc">We build mission-critical web applications, automated CRM ecosystems, and secure high-capacity media archival storage solutions engineered for scale.</p>
+                                <h1 class="hero-title">Empowering Businesses Through <span class="text-gradient">AI &amp; Intelligent Software</span></h1>
+                                <p class="hero-desc">We engineer custom AI models, LLM &amp; computer-vision pipelines, native Android applications, automated CRM ecosystems, and high-capacity cloud media vaults.</p>
                                 <div class="d-flex flex-wrap gap-3">
                                     <a href="#services" class="btn btn-brand-primary btn-lg">
                                         <i class="fa-solid fa-rocket"></i> Explore Services
@@ -496,6 +496,155 @@
         </div>
     </section>
 
+    <!-- AI & Custom Models Visualization Studio -->
+    <section id="ai-models" class="section-padding ai-studio-section">
+        <div class="ai-studio-grid-bg"></div>
+        <div class="container position-relative">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="ai-badge-glow mb-3"><i class="fa-solid fa-microchip"></i> AI &amp; Applied Machine Learning</span>
+                <h2 class="section-title">We Build &amp; Deploy Custom AI Models</h2>
+                <p class="section-desc">From fine-tuned Large Language Models and RAG agents to on-device Computer Vision, OCR, and Indic NLP—our AI models power real-world web and mobile products.</p>
+            </div>
+
+            <!-- Interactive Model Switcher Tabs -->
+            <div class="ai-model-tabs justify-content-center mb-4" data-aos="fade-up">
+                <button type="button" class="ai-tab-btn active" data-ai-tab="llm"><i class="fa-solid fa-robot"></i> LLM &amp; RAG Agents</button>
+                <button type="button" class="ai-tab-btn" data-ai-tab="vision"><i class="fa-solid fa-eye"></i> Computer Vision &amp; OCR</button>
+                <button type="button" class="ai-tab-btn" data-ai-tab="nlp"><i class="fa-solid fa-language"></i> Indic NLP &amp; Voice</button>
+                <button type="button" class="ai-tab-btn" data-ai-tab="analytics"><i class="fa-solid fa-wave-square"></i> Predictive &amp; Media AI</button>
+            </div>
+
+            <!-- Interactive AI Console & Neural Visualization -->
+            <div class="ai-console-card mb-5" data-aos="zoom-in">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <span class="badge bg-info bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2 rounded-pill mb-3" id="aiModelBadge">LLM &amp; RAG Enterprise Agents</span>
+                        <h3 class="text-white fw-bold mb-3" id="aiModelTitle">Custom Fine-Tuned LLMs &amp; Retrieval Pipelines</h3>
+                        <p class="text-light opacity-75 mb-4" id="aiModelDesc">We deploy domain-adapted language models with vector search (RAG), tool-calling workflows, and strict enterprise guardrails for CRM automation, document Q&amp;A, and legal/technical copilots.</p>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-4">
+                                <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+                                    <small class="text-info d-block mb-1">Model Precision</small>
+                                    <div class="fs-4 fw-bold text-white" id="aiMetricAccuracy">97%</div>
+                                    <div class="ai-metric-bar-wrap mt-2">
+                                        <div class="ai-metric-bar" id="aiMetricAccuracyBar" style="width: 97%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+                                    <small class="text-info d-block mb-1">Inference Latency</small>
+                                    <div class="fs-4 fw-bold text-white" id="aiMetricLatency">320 ms</div>
+                                    <small class="text-success"><i class="fa-solid fa-bolt me-1"></i>Real-time ready</small>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+                                    <small class="text-info d-block mb-1">Runtime Target</small>
+                                    <div class="fs-6 fw-bold text-white mt-1" id="aiMetricDeployment">Cloud / Hybrid VPC</div>
+                                    <small class="text-light opacity-75">Zero data lock-in</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-2" id="aiModelTags">
+                            <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2">OpenAI / Gemini APIs</span>
+                            <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2">Llama &amp; Mistral Fine-Tuning</span>
+                            <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2">pgvector / FAISS RAG</span>
+                            <span class="badge bg-primary bg-opacity-25 text-info border border-info border-opacity-25 px-3 py-2">Agentic Workflows</span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 text-center">
+                        <!-- Animated Neural Network SVG Visualization -->
+                        <svg class="ai-neural-svg" viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI Neural Network Model Architecture">
+                            <defs>
+                                <linearGradient id="neuralGrad" x1="0" y1="0" x2="420" y2="280" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#3B50DF" />
+                                    <stop offset="50%" stop-color="#38BDF8" />
+                                    <stop offset="100%" stop-color="#10B981" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Connections: Input -> Hidden 1 -->
+                            <line class="neural-link" x1="55" y1="60" x2="155" y2="45" />
+                            <line class="neural-link" x1="55" y1="60" x2="155" y2="110" />
+                            <line class="neural-link" x1="55" y1="140" x2="155" y2="45" />
+                            <line class="neural-link" x1="55" y1="140" x2="155" y2="110" />
+                            <line class="neural-link" x1="55" y1="140" x2="155" y2="175" />
+                            <line class="neural-link" x1="55" y1="220" x2="155" y2="175" />
+                            <line class="neural-link" x1="55" y1="220" x2="155" y2="235" />
+                            <!-- Connections: Hidden 1 -> Hidden 2 -->
+                            <line class="neural-link" x1="155" y1="45" x2="265" y2="80" />
+                            <line class="neural-link" x1="155" y1="110" x2="265" y2="80" />
+                            <line class="neural-link" x1="155" y1="110" x2="265" y2="145" />
+                            <line class="neural-link" x1="155" y1="175" x2="265" y2="145" />
+                            <line class="neural-link" x1="155" y1="175" x2="265" y2="210" />
+                            <line class="neural-link" x1="155" y1="235" x2="265" y2="210" />
+                            <!-- Connections: Hidden 2 -> Output -->
+                            <line class="neural-link" x1="265" y1="80" x2="365" y2="100" />
+                            <line class="neural-link" x1="265" y1="145" x2="365" y2="100" />
+                            <line class="neural-link" x1="265" y1="145" x2="365" y2="180" />
+                            <line class="neural-link" x1="265" y1="210" x2="365" y2="180" />
+                            <!-- Input Layer Nodes -->
+                            <circle class="neural-node" cx="55" cy="60" r="12" fill="#3B50DF" stroke="#93C5FD" stroke-width="2" />
+                            <circle class="neural-node" cx="55" cy="140" r="12" fill="#3B50DF" stroke="#93C5FD" stroke-width="2" />
+                            <circle class="neural-node" cx="55" cy="220" r="12" fill="#3B50DF" stroke="#93C5FD" stroke-width="2" />
+                            <!-- Hidden Layer 1 Nodes -->
+                            <circle class="neural-node-alt" cx="155" cy="45" r="11" fill="#0284C7" stroke="#7DD3FC" stroke-width="2" />
+                            <circle class="neural-node-alt" cx="155" cy="110" r="11" fill="#0284C7" stroke="#7DD3FC" stroke-width="2" />
+                            <circle class="neural-node-alt" cx="155" cy="175" r="11" fill="#0284C7" stroke="#7DD3FC" stroke-width="2" />
+                            <circle class="neural-node-alt" cx="155" cy="235" r="11" fill="#0284C7" stroke="#7DD3FC" stroke-width="2" />
+                            <!-- Hidden Layer 2 Nodes -->
+                            <circle class="neural-node" cx="265" cy="80" r="12" fill="#6339D6" stroke="#C4B5FD" stroke-width="2" />
+                            <circle class="neural-node" cx="265" cy="145" r="12" fill="#6339D6" stroke="#C4B5FD" stroke-width="2" />
+                            <circle class="neural-node" cx="265" cy="210" r="12" fill="#6339D6" stroke="#C4B5FD" stroke-width="2" />
+                            <!-- Output Layer Nodes -->
+                            <circle class="neural-node-alt" cx="365" cy="100" r="14" fill="#10B981" stroke="#A7F3D0" stroke-width="2.5" />
+                            <circle class="neural-node-alt" cx="365" cy="180" r="14" fill="#10B981" stroke="#A7F3D0" stroke-width="2.5" />
+                            <!-- Layer Labels -->
+                            <text x="55" y="264" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="Outfit, sans-serif">Inputs</text>
+                            <text x="210" y="264" fill="#94A3B8" font-size="11" text-anchor="middle" font-family="Outfit, sans-serif">Neural &amp; RAG Layers</text>
+                            <text x="365" y="264" fill="#34D399" font-size="11" text-anchor="middle" font-family="Outfit, sans-serif">Predictions</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4-Stage AI Delivery Pipeline -->
+            <div class="row g-3" data-aos="fade-up">
+                <div class="col-md-6 col-lg-3">
+                    <div class="ai-pipeline-step">
+                        <span class="ai-step-num">01</span>
+                        <h5 class="text-white fw-bold mb-2">Data &amp; Media Ingestion</h5>
+                        <p class="small text-light opacity-75 mb-0">Structured databases, scanned documents, PDFs, audio streams, and enterprise knowledge bases.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="ai-pipeline-step">
+                        <span class="ai-step-num">02</span>
+                        <h5 class="text-white fw-bold mb-2">Model Training &amp; RAG</h5>
+                        <p class="small text-light opacity-75 mb-0">Domain fine-tuning, vector embeddings, quantization for mobile edge, and evaluation benchmarks.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="ai-pipeline-step">
+                        <span class="ai-step-num">03</span>
+                        <h5 class="text-white fw-bold mb-2">Edge &amp; Cloud Inference</h5>
+                        <p class="small text-light opacity-75 mb-0">Low-latency FastAPI microservices and on-device TensorFlow Lite / ML Kit execution.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="ai-pipeline-step">
+                        <span class="ai-step-num">04</span>
+                        <h5 class="text-white fw-bold mb-2">Production Apps</h5>
+                        <p class="small text-light opacity-75 mb-0">Seamless integration into Android apps, web dashboards, CRM workflows, and archival vaults.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- About Us Section -->
     <section id="about" class="section-padding about-section">
         <div class="container">
@@ -677,6 +826,145 @@
                 <a href="portfolio.html" class="btn btn-brand-primary">
                     <i class="fa-solid fa-folder-open"></i> Browse Complete Portfolio & Case Studies
                 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developed Android Applications Showcase -->
+    <section id="our-apps" class="section-padding apps-showcase-section border-top">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Our Mobile Products</span>
+                <h2 class="section-title">Apps Developed by Rooys Soft Tech</h2>
+                <p class="section-desc">Native Android applications engineered with unified Material 3 Indigo design, on-device AI intelligence, and broad compatibility across Android 7.0 to Android 15.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- App 1: Smart File Scanner & Reader -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="app-card-modern">
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <div class="app-icon-badge"><i class="fa-solid fa-file-pdf"></i></div>
+                            <span class="app-compat-pill"><i class="fa-brands fa-android"></i> Android 7.0 – 15</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Smart File Scanner &amp; Reader</h4>
+                        <p class="text-secondary small mb-3">All-in-one document scanner with AI OCR text extraction, PDF viewer &amp; annotator, Word/Excel/PPT editor, and smart file compressor.</p>
+                        <div class="d-flex flex-wrap gap-1 mb-4">
+                            <span class="app-tech-tag">AI OCR</span>
+                            <span class="app-tech-tag">PDF Annotator</span>
+                            <span class="app-tech-tag">Office Suite</span>
+                        </div>
+                        <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                            <a href="https://github.com/rooyssofttech/file_scanner_reader" target="_blank" rel="noopener" class="fw-semibold text-primary"><i class="fa-brands fa-github me-1"></i> Repository</a>
+                            <a href="portfolio.html#apps-showcase" class="text-muted small fw-semibold">Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App 2: Smart Gallery -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                    <div class="app-card-modern">
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <div class="app-icon-badge"><i class="fa-solid fa-images"></i></div>
+                            <span class="app-compat-pill"><i class="fa-brands fa-android"></i> Android 7.0 – 15</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Smart Gallery</h4>
+                        <p class="text-secondary small mb-3">High-speed photo &amp; video organizer featuring a visual storage analyzer, encrypted private vault, ZIP archive tools, and immersive media viewer.</p>
+                        <div class="d-flex flex-wrap gap-1 mb-4">
+                            <span class="app-tech-tag">Storage Analyzer</span>
+                            <span class="app-tech-tag">Secure Vault</span>
+                            <span class="app-tech-tag">Material 3</span>
+                        </div>
+                        <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                            <a href="https://github.com/rooyssofttech/galleray" target="_blank" rel="noopener" class="fw-semibold text-primary"><i class="fa-brands fa-github me-1"></i> Repository</a>
+                            <a href="portfolio.html#apps-showcase" class="text-muted small fw-semibold">Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App 3: Indic Keyboard -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="app-card-modern">
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <div class="app-icon-badge"><i class="fa-solid fa-keyboard"></i></div>
+                            <span class="app-compat-pill"><i class="fa-brands fa-android"></i> Android 7.0 – 15</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Indic Keyboard</h4>
+                        <p class="text-secondary small mb-3">Fast multilingual Indic &amp; English keyboard with intelligent word prediction, transliteration, voice-to-text typing, and adaptive Day/Night themes.</p>
+                        <div class="d-flex flex-wrap gap-1 mb-4">
+                            <span class="app-tech-tag">Indic NLP</span>
+                            <span class="app-tech-tag">Voice Typing</span>
+                            <span class="app-tech-tag">Smart Suggest</span>
+                        </div>
+                        <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                            <a href="https://github.com/rooyssofttech/keyboard" target="_blank" rel="noopener" class="fw-semibold text-primary"><i class="fa-brands fa-github me-1"></i> Repository</a>
+                            <a href="portfolio.html#apps-showcase" class="text-muted small fw-semibold">Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App 4: Indian Law Guide -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="app-card-modern">
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <div class="app-icon-badge"><i class="fa-solid fa-scale-balanced"></i></div>
+                            <span class="app-compat-pill"><i class="fa-brands fa-android"></i> Android 8.0 – 15</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Indian Law Guide</h4>
+                        <p class="text-secondary small mb-3">Comprehensive offline legal reference covering BNS, BNSS, BSA, IPC, CrPC, and IEA with instant section search, cross-references, and bookmarks.</p>
+                        <div class="d-flex flex-wrap gap-1 mb-4">
+                            <span class="app-tech-tag">BNS / IPC</span>
+                            <span class="app-tech-tag">Offline Room DB</span>
+                            <span class="app-tech-tag">Instant Search</span>
+                        </div>
+                        <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                            <a href="contact.html?project=IndianLawGuide" class="fw-semibold text-primary"><i class="fa-solid fa-paper-plane me-1"></i> Request Demo</a>
+                            <a href="portfolio.html#apps-showcase" class="text-muted small fw-semibold">Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App 5: Phone Dialer -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                    <div class="app-card-modern">
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <div class="app-icon-badge"><i class="fa-solid fa-phone-volume"></i></div>
+                            <span class="app-compat-pill"><i class="fa-brands fa-android"></i> Android 8.0 – 15</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Smart Phone Dialer</h4>
+                        <p class="text-secondary small mb-3">Modern Jetpack Compose dialer with custom InCallService UI, T9 smart contact search, call history analytics, and quick-response controls.</p>
+                        <div class="d-flex flex-wrap gap-1 mb-4">
+                            <span class="app-tech-tag">Jetpack Compose</span>
+                            <span class="app-tech-tag">InCallService</span>
+                            <span class="app-tech-tag">Kotlin</span>
+                        </div>
+                        <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                            <a href="https://github.com/rooyssofttech/phone_dialer" target="_blank" rel="noopener" class="fw-semibold text-primary"><i class="fa-brands fa-github me-1"></i> Repository</a>
+                            <a href="portfolio.html#apps-showcase" class="text-muted small fw-semibold">Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App 6: Social Media Screen Recorder -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="app-card-modern">
+                        <div class="d-flex align-items-center justify-content-between mb-3">
+                            <div class="app-icon-badge"><i class="fa-solid fa-video"></i></div>
+                            <span class="app-compat-pill"><i class="fa-brands fa-android"></i> Android 7.0 – 15</span>
+                        </div>
+                        <h4 class="fw-bold mb-2">Social Media Screen Recorder</h4>
+                        <p class="text-secondary small mb-3">Creator studio for HD screen &amp; internal audio recording, RTMP live streaming, image/text-to-video synthesis, trimming, and custom watermarks.</p>
+                        <div class="d-flex flex-wrap gap-1 mb-4">
+                            <span class="app-tech-tag">RTMP Live</span>
+                            <span class="app-tech-tag">Text-to-Video</span>
+                            <span class="app-tech-tag">Audio DSP</span>
+                        </div>
+                        <div class="mt-auto d-flex justify-content-between align-items-center pt-3 border-top">
+                            <a href="https://github.com/rooyssofttech/social_media_recorder" target="_blank" rel="noopener" class="fw-semibold text-primary"><i class="fa-brands fa-github me-1"></i> Repository</a>
+                            <a href="portfolio.html#apps-showcase" class="text-muted small fw-semibold">Details <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
